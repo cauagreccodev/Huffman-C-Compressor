@@ -30,11 +30,15 @@ To build this application without relying on external libraries, the following s
 4. Create a file named text.txt in the same directory and add some sample text to it.
 5. Run the executable depending on your Operating System:
 
-   For Windows (PowerShell or Command Prompt):
-   .\huffman.exe
+   ./huffman <file_name>
 
-   For Linux or macOS:
-   ./huffman
+   Example:
+
+   ./huffman text.txt
+
+   IMPORTANT: If the file name contains spaces, you must use double quotes around it.
+   
+   Example: ./huffman "Caua Grecco.pdf"
 
 6. Follow the on-screen interactive menu to test the functionalities.
 

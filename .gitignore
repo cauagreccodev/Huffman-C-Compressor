@@ -1,0 +1,13 @@
+music.mp3
+summary.txt
+video.mp4
+
+*.exe
+
+*.mp4
+*.pdf
+*.docx
+*.png
+*.jpg
+*.huff
+decompacted*
