@@ -28,7 +28,13 @@ int main(int argc, char *argv[]){ //aceitar argumentos no terminal
         printf("Welcome to the Huffman C Compressor!!! \n");
         printf("[1] Compact [2] Decompact [3] Remove Files [4] Close Program\n");
         printf("Digit your option: ");
-        scanf("%d",&opt);
+        if(scanf("%d",&opt) != 1){
+            int c;
+            while(c = getchar() != '\n' && c != EOF){}
+
+            printf("INVALID ANSWER!!! TRY AGAIN\n");
+            continue;
+        }
 
         int frequencys[256] = {0}; //zerar o array com as chaves {0} para evitar bugs
         unsigned char buffer[4096]; //vamos utilizar para o caso de arquivos grandes como .mp4 e .mp3
@@ -166,8 +172,13 @@ int main(int argc, char *argv[]){ //aceitar argumentos no terminal
                 printf("Select the FILE to remove\n");
                 printf("[1] compressed.huff [2] %s [3] Voltar\n",name_to_remove);
                 printf("Digit your option: ");
-                scanf("%d",&removeOpt);
-                
+                if(scanf("%d",&removeOpt) != 1){
+                    int c;
+                    while(c = getchar() != '\n' && c != EOF){}
+
+                    printf("INVALID ANSWER!!! TRY AGAIN\n");
+                    continue;
+                }
                 if(removeOpt == 1){
                     if(remove("compressed.huff") == 0)
                         printf("compressed.huff REMOVED!!!\n");

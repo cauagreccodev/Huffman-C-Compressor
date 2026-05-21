@@ -38,7 +38,7 @@ To build this application without relying on external libraries, the following s
 
    IMPORTANT: If the file name contains spaces, you must use double quotes around it.
    
-   Example: ./huffman "Caua Grecco.pdf"
+   Example: ./huffman "Cauã Grecco.pdf"
 
 6. Follow the on-screen interactive menu to test the functionalities.
 
