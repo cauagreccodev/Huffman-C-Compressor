@@ -125,6 +125,10 @@ int main(int argc, char *argv[]){ //aceitar argumentos no terminal
         else if(opt == 2){
             printf("Decompacting...\n");
             compressed = fopen("compressed.huff","rb");
+            if(compressed == NULL){
+                printf("No such file or directory...\n");
+                continue;
+            }
             char extension_backup[10];
             char new_name[256];
             fscanf(compressed,"%s", extension_backup); //fscanf ira recuperar o extension do compactar, recuperando se ele e .txt ou .mp4 por exemplo
